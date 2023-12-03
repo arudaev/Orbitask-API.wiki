@@ -1,5 +1,3 @@
-# Home Page for Orbitask Wiki
-
 Welcome to the official Wiki for Orbitask, a project hosted on GitHub by @HlexNC. Orbitask is an innovative API designed to transform the way individuals and teams plan their workweeks and communicate their daily updates. This project uniquely integrates the power of OpenAI's GPT Assistants to ensure that planning and reporting are both efficient and intuitive.
 
 ## About Orbitask
